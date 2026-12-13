@@ -1,0 +1,45 @@
+{
+  "generated_at": "2026-11-30T14:26:55",
+  "incident": {
+    "id": "INC-003",
+    "title": "Avarie conductă / blocaj stradal",
+    "location": [
+      44.438,
+      26.104
+    ],
+    "severity": "Ridicat",
+    "blocked_road": true
+  },
+  "crew": {
+    "id": "EQ-1",
+    "name": "Echipaj Intervenție Nord",
+    "location": [
+      44.45,
+      26.095
+    ],
+    "available": false
+  },
+  "route": {
+    "estimated_minutes": 22.4,
+    "recalculated": true,
+    "waypoints": [
+      [
+        44.45,
+        26.095
+      ],
+      [
+        44.446000000000005,
+        26.0975
+      ],
+      [
+        44.438,
+        26.104
+      ]
+    ]
+  },
+  "weather": {
+    "severity": "Normal",
+    "description": "Vânt: 12.2 km/h, Precipitații: 0.0 mm (multiplicator viteză: 1.00)",
+    "speed_factor": 1.0
+  }
+}

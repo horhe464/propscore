@@ -1,0 +1,7 @@
+RAPORT INCIDENT - INC-003
+Data generarii: 2026-11-30T14:27:09
+Titlu: Avarie conductă / blocaj stradal | Severitate: Ridicat | Blocaj: True
+Coordonate incident: (44.438, 26.104)
+Echipaj asignat: Echipaj Intervenție Nord (EQ-1)
+Timp estimat: 22.4 min (recalculat: True)
+Meteo: Normal - Vânt: 12.2 km/h, Precipitații: 0.0 mm (multiplicator viteză: 1.00)
