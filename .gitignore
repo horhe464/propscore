@@ -14,3 +14,9 @@ Thumbs.db
 *.dbf
 *.shx
 *.prj
+*.pbf
+*.osm.pbf
+data/
+raw_data/
+preview_*.html
+.pytest_cache/
